@@ -21,7 +21,7 @@ Older versions are also on [​Hobbes](http://hobbes.nmsu.edu/h-search.php?key=b
 ## Authors
 Bubblepad was originally written by Chris Wohlgemuth.
 
-### License
+## License
 Bubblepad is Open Source Software under a BSD like license.
 
 /*
