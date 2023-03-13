@@ -12,11 +12,9 @@ Key features
 * It's free! 
 
 ## Screenshot
-
-
 You can see two Bubblepads in different sizes. The one at the bottom has a mix of normal OS/2 icons (objects without a PNG icon) and PNG icons.
-Download
 
+## Download
 The latest binary version available is [​BubblePad V1.08](http://hobbes.nmsu.edu/h-search.php?sh=1&button=Search&key=bubblepad_v108.zip&stype=all&sort=type_name&dir=%2F) (18/12/2011)
 
 Older versions are also on [​Hobbes](http://hobbes.nmsu.edu/h-search.php?key=bubblepad&pushbutton=Search).
