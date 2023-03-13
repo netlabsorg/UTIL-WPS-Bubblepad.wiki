@@ -13,6 +13,7 @@ Key features
 
 ## Screenshot
 You can see two Bubblepads in different sizes. The one at the bottom has a mix of normal OS/2 icons (objects without a PNG icon) and PNG icons.
+![Bubblepad Screenshot](https://github.com/netlabsorg/UTIL-WPS-Bubblepad/blob/master/docs/Images/desktop-noia-blue.jpg)
 
 ## Download
 The latest binary version available is [​BubblePad V1.08](http://hobbes.nmsu.edu/h-search.php?sh=1&button=Search&key=bubblepad_v108.zip&stype=all&sort=type_name&dir=%2F) (18/12/2011)
